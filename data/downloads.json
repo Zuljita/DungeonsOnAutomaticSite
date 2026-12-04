@@ -5,18 +5,18 @@
   "sourceReleaseTag": "dungeons-continuous",
   "releaseName": "Dungeons on Automatic — continuous build",
   "publishedAt": "2026-08-19T09:49:47Z",
-  "updatedAt": "2026-12-03T11:39:07Z",
-  "generatedAt": "2026-12-04T07:15:02.353Z",
+  "updatedAt": "2026-12-04T13:49:51Z",
+  "generatedAt": "2026-12-04T16:03:38.828Z",
   "downloads": [
     {
       "id": "windows-x64",
       "label": "Windows installer",
       "assetName": "Dungeons-on-Automatic-windows-x64-setup.exe",
       "feedName": "latest.yml",
-      "version": "0.2.79",
-      "releaseDate": "2026-12-03T11:31:35.860Z",
-      "size": 124092205,
-      "digest": "sha256:1c260813ff0223a6a424cc49e15ed638e992d86a3386d340510fa5b3934a70c1",
+      "version": "0.2.80",
+      "releaseDate": "2026-12-04T13:49:02.762Z",
+      "size": 124108519,
+      "digest": "sha256:2b841253cc0d33080df6c3d1432e4001bdfc0e33422b7dcd4412ec2bfec7e410",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/continuous/Dungeons-on-Automatic-windows-x64-setup.exe"
     },
     {

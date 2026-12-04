@@ -2,6 +2,87 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "kind": "pull-request",
+      "number": 174,
+      "title": "Dungeons: a Site arrangement knob sets one environment within another",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-04T07:23:59-06:00",
+      "shortSha": "f1cb1e9",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Dungeons planner: caves breach built walls instead of meeting by corridor",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-04T07:05:49-06:00",
+      "shortSha": "782a43b",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Dungeons: an Environment knob pins the site's main biome",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-04T06:48:35-06:00",
+      "shortSha": "08560aa",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Docs: cite program-layout by its full path",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-03T23:53:35-06:00",
+      "shortSha": "dbab6b6",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Docs: the Layout knob reaches the room-first planner",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-03T23:53:25-06:00",
+      "shortSha": "600c40b",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Dungeons: planned-layout smoke pins the Layout knob",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-03T23:46:11-06:00",
+      "shortSha": "5a12859",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Dungeons planner: masonry biomes square their chambers",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-03T23:45:23-06:00",
+      "shortSha": "f960196",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Dungeons: declare a Layout knob that opts into the room-first planner",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-03T23:43:51-06:00",
+      "shortSha": "d4d55ba",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "WIP: port layout planner candidate (v11) behind layoutExperiment flag",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-03T23:39:42-06:00",
+      "shortSha": "13e07b3",
+      "commits": []
+    },
+    {
       "kind": "commit",
       "number": null,
       "title": "Allow isolated renderer CI without a privileged sandbox helper",
