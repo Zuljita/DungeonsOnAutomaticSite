@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "kind": "commit",
+      "number": null,
+      "title": "Add experimental RPG Stories GM and player exports",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-06T08:48:16-06:00",
+      "shortSha": "9f6e91a",
+      "commits": []
+    },
+    {
       "kind": "pull-request",
       "number": 174,
       "title": "Dungeons: a Site arrangement knob sets one environment within another",
