@@ -166,6 +166,11 @@
     var link = document.querySelector('.art-downloads a[data-art="hex-token"]');
     var plainHref = link ? link.getAttribute('href') : null;
     var objectUrl = null;
+    // The composite fetches a ~1.5 MB PNG before it can draw, so a click that
+    // lands in that window would download the plain token. `pending` holds the
+    // in-flight composite; a click made while it runs waits for it.
+    var pending = null;
+    var replaying = false;
 
     function releaseObjectUrl() {
       if (!objectUrl) return;
@@ -176,20 +181,42 @@
     function updateDownload(on) {
       if (!link) return;
       if (!on) {
+        pending = null;
         link.setAttribute('href', plainHref);
         releaseObjectUrl();
         return;
       }
-      composite(frames[0].img.currentSrc || frames[0].img.src, TOKEN_SIZE)
+      var request = composite(frames[0].img.currentSrc || frames[0].img.src, TOKEN_SIZE)
         .then(function (blob) {
-          if (!input.checked) return; // toggled off while we were working
+          if (pending !== request) return; // toggled off (or again) meanwhile
           releaseObjectUrl();
           objectUrl = URL.createObjectURL(blob);
           link.setAttribute('href', objectUrl);
         })
         .catch(function () {
-          link.setAttribute('href', plainHref);
+          if (pending === request) link.setAttribute('href', plainHref);
+        })
+        .then(function () {
+          if (pending === request) pending = null;
         });
+      pending = request;
+    }
+
+    if (link) {
+      link.addEventListener('click', function (event) {
+        if (replaying || !pending) return;
+        event.preventDefault();
+        link.setAttribute('aria-busy', 'true');
+        pending.then(function () {
+          link.removeAttribute('aria-busy');
+          replaying = true;
+          try {
+            link.click();
+          } finally {
+            replaying = false;
+          }
+        });
+      });
     }
 
     function apply(on) {
