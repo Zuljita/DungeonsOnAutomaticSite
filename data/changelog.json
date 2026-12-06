@@ -4,10 +4,55 @@
     {
       "kind": "commit",
       "number": null,
+      "title": "Dungeons: regenerate REGISTRY after rebase",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-06T09:30:02-06:00",
+      "shortSha": "304fe4f",
+      "commits": []
+    },
+    {
+      "kind": "pull-request",
+      "number": 172,
+      "title": "Dungeons: bench a model arm for breach placement; answer is not yet",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-06T09:29:40-06:00",
+      "shortSha": "adce250",
+      "commits": []
+    },
+    {
+      "kind": "pull-request",
+      "number": 171,
+      "title": "Dungeons planner: a stated premise decides which side of a breach dug",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-06T08:49:27-06:00",
+      "shortSha": "7fb1181",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
       "title": "Add experimental RPG Stories GM and player exports",
       "authorName": "Kyle Norton",
       "authoredAt": "2026-12-06T08:48:16-06:00",
       "shortSha": "9f6e91a",
+      "commits": []
+    },
+    {
+      "kind": "pull-request",
+      "number": 173,
+      "title": "Dungeons: make planned breaches visible on the map, in the key and in exports",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-06T08:37:51-06:00",
+      "shortSha": "ab192c3",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Dungeons: name the site's environments in the status line and preview (#176, #177)",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-06T08:29:35-06:00",
+      "shortSha": "238a3e0",
       "commits": []
     },
     {
