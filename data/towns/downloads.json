@@ -5,18 +5,18 @@
   "sourceReleaseTag": "towns-continuous",
   "releaseName": "Towns on Automatic — continuous build",
   "publishedAt": "2026-08-22T00:41:58Z",
-  "updatedAt": "2026-12-04T18:01:52Z",
-  "generatedAt": "2026-12-06T11:29:20.018Z",
+  "updatedAt": "2026-12-06T15:12:16Z",
+  "generatedAt": "2026-12-06T19:30:49.561Z",
   "downloads": [
     {
       "id": "windows-x64",
       "label": "Windows installer",
       "assetName": "Towns-on-Automatic-win-x64-setup.exe",
       "feedName": "latest.yml",
-      "version": "0.1.75",
-      "releaseDate": "2026-12-04T18:00:13.875Z",
-      "size": 94840975,
-      "digest": "sha256:55892d3fd5da46d5d07e126aaea831bd3b3239fa64cb82897a755a3d1673fb88",
+      "version": "0.1.78",
+      "releaseDate": "2026-12-06T15:11:29.736Z",
+      "size": 94842534,
+      "digest": "sha256:86ff5718906a5118cf1f521e90e26b017b0f1d4ce791247e582ef3b0e020845c",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/towns-continuous/Towns-on-Automatic-win-x64-setup.exe"
     },
     {
