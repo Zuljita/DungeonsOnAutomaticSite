@@ -5,18 +5,18 @@
   "sourceReleaseTag": "hexes-continuous",
   "releaseName": "Hexes on Automatic — continuous build",
   "publishedAt": "2026-08-19T09:48:59Z",
-  "updatedAt": "2026-12-04T17:57:16Z",
-  "generatedAt": "2026-12-06T11:28:47.003Z",
+  "updatedAt": "2026-12-06T15:11:06Z",
+  "generatedAt": "2026-12-06T19:29:19.846Z",
   "downloads": [
     {
       "id": "windows-x64",
       "label": "Windows installer",
       "assetName": "Hexes-on-Automatic-win-x64-setup.exe",
       "feedName": "latest.yml",
-      "version": "0.1.89",
-      "releaseDate": "2026-12-04T17:55:59.275Z",
-      "size": 94786762,
-      "digest": "sha256:403b07f5e4db7c1d5be7953b16426e939bf07912eb4df1b55b90952cbf65a1cc",
+      "version": "0.1.97",
+      "releaseDate": "2026-12-06T15:10:12.896Z",
+      "size": 94802060,
+      "digest": "sha256:16882391afff1c912f995f3b334a3f87a8588819acc31c13b5702970e1903fe7",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/hexes-continuous/Hexes-on-Automatic-win-x64-setup.exe"
     },
     {
