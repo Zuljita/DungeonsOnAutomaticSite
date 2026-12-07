@@ -4,7 +4,7 @@
   "candidate": {
     "id": "enraged-eggplant-monsters",
     "name": "Enraged Eggplant Monster Library",
-    "candidateVersion": "0.7.1",
+    "candidateVersion": "0.7.2",
     "recordCount": 457,
     "approvedCount": 457,
     "reviewRequiredCount": 0,
@@ -16,10 +16,10 @@
   "latest": {
     "id": "enraged-eggplant-monsters",
     "name": "Dungeons on Automatic Monster Library",
-    "version": "0.7.1",
-    "path": "packages/enraged-eggplant-0.7.1.json",
-    "fileName": "enraged-eggplant-0.7.1.json",
-    "sha256": "fa0a8feb55686c27bf600ea70650fcfbcc46da4468d3b8619af184303924d36f",
+    "version": "0.7.2",
+    "path": "packages/enraged-eggplant-0.7.2.json",
+    "fileName": "enraged-eggplant-0.7.2.json",
+    "sha256": "d76d98cb88c350a2be3d36dc0de922301e954da09a7e2f069102f5720fcb782b",
     "monsterCount": 457,
     "art": {
       "manifestUrl": "https://assets.dungeonsonautomatic.com/monsters/image-manifest.json",
@@ -27,6 +27,6 @@
       "tokenCount": 457,
       "hexTokenCount": 457
     },
-    "publishedAt": "2026-12-06T23:20:28.402Z"
+    "publishedAt": "2026-12-07T06:09:02.998Z"
   }
 }
