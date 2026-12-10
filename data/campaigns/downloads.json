@@ -5,18 +5,18 @@
   "sourceReleaseTag": "campaigns-continuous",
   "releaseName": "Campaigns on Automatic — continuous build",
   "publishedAt": "2026-08-21T02:55:49Z",
-  "updatedAt": "2026-12-07T23:02:21Z",
-  "generatedAt": "2026-12-09T22:08:45.972Z",
+  "updatedAt": "2026-12-10T00:05:42Z",
+  "generatedAt": "2026-12-10T10:26:00.832Z",
   "downloads": [
     {
       "id": "windows-x64",
       "label": "Windows installer",
       "assetName": "Campaigns-on-Automatic-win-x64-setup.exe",
       "feedName": "latest.yml",
-      "version": "0.1.75",
-      "releaseDate": "2026-12-07T22:52:04.571Z",
-      "size": 94752179,
-      "digest": "sha256:6afc8a5ec9025e9bc4bac8181ed0a631320904c9d5bf43e64509354911168153",
+      "version": "0.1.76",
+      "releaseDate": "2026-12-10T00:05:05.388Z",
+      "size": 94752018,
+      "digest": "sha256:0ead0e8fcd905ed8b4978f6f9743f39973cc9a5647b78ad8d0e933e49398e0dd",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/campaigns-continuous/Campaigns-on-Automatic-win-x64-setup.exe"
     },
     {
@@ -46,10 +46,10 @@
       "label": "Linux x86_64",
       "assetName": "Campaigns-on-Automatic-linux-x86_64.AppImage",
       "feedName": "latest-linux.yml",
-      "version": "0.1.75",
-      "releaseDate": "2026-12-07T22:51:47.901Z",
-      "size": 117382643,
-      "digest": "sha256:e947ad4575996545819b561c6ff1328be7f02493705c3f1a117efa6ce8e249db",
+      "version": "0.1.76",
+      "releaseDate": "2026-12-10T00:05:31.081Z",
+      "size": 117382658,
+      "digest": "sha256:f8e9e17f06649a7b62add0cf4dcd612bba9a4b9d9395784a00b986e07ea16c11",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/campaigns-continuous/Campaigns-on-Automatic-linux-x86_64.AppImage"
     },
     {
@@ -57,10 +57,10 @@
       "label": "Linux ARM64",
       "assetName": "Campaigns-on-Automatic-linux-arm64.AppImage",
       "feedName": "latest-linux-arm64.yml",
-      "version": "0.1.75",
-      "releaseDate": "2026-12-07T22:51:47.901Z",
-      "size": 117994255,
-      "digest": "sha256:530db74c4370d139dc3d368f6d719736205c97496b61c0146250c472f83cbd06",
+      "version": "0.1.76",
+      "releaseDate": "2026-12-10T00:05:31.081Z",
+      "size": 117994253,
+      "digest": "sha256:4cf8e6c002f724bf3ef441749a24ad4c91dae72899adfde85e5b51f0f143852e",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/campaigns-continuous/Campaigns-on-Automatic-linux-arm64.AppImage"
     }
   ]
