@@ -5,18 +5,18 @@
   "sourceReleaseTag": "dungeons-continuous",
   "releaseName": "Dungeons on Automatic — continuous build",
   "publishedAt": "2026-08-19T09:49:47Z",
-  "updatedAt": "2026-12-10T00:05:47Z",
-  "generatedAt": "2026-12-11T20:10:16.037Z",
+  "updatedAt": "2026-12-12T02:28:19Z",
+  "generatedAt": "2026-12-12T10:31:55.755Z",
   "downloads": [
     {
       "id": "windows-x64",
       "label": "Windows installer",
       "assetName": "Dungeons-on-Automatic-windows-x64-setup.exe",
       "feedName": "latest.yml",
-      "version": "0.2.90",
-      "releaseDate": "2026-12-10T00:04:01.000Z",
-      "size": 124127497,
-      "digest": "sha256:2daad6602693e79447dab66176ba55bd7f01d1507478f1d835dbf526363537cf",
+      "version": "0.2.91",
+      "releaseDate": "2026-12-12T02:27:36.662Z",
+      "size": 124127362,
+      "digest": "sha256:c807a4933c3b83d93ab546457b2d4639ce7aa204c76213c3e54543ebbaea212d",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/continuous/Dungeons-on-Automatic-windows-x64-setup.exe"
     },
     {
@@ -24,10 +24,10 @@
       "label": "macOS Apple silicon",
       "assetName": "Dungeons-on-Automatic-mac-arm64.zip",
       "feedName": "latest-mac.yml",
-      "version": "0.2.90",
-      "releaseDate": "2026-12-10T00:04:57.669Z",
-      "size": 142167026,
-      "digest": "sha256:0eb4e649c4440ec9da8eea6b5c8a0d3026a5bdc8c94e6e2ad4a9a88d64840a3d",
+      "version": "0.2.91",
+      "releaseDate": "2026-12-12T02:27:19.744Z",
+      "size": 142167040,
+      "digest": "sha256:4188649964c8d746e80aad089c3e6e5522e6d6b909e9034e72b5aca62fb36221",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/continuous/Dungeons-on-Automatic-mac-arm64.zip"
     },
     {
@@ -35,10 +35,10 @@
       "label": "macOS Intel",
       "assetName": "Dungeons-on-Automatic-mac-x64.zip",
       "feedName": "latest-mac.yml",
-      "version": "0.2.90",
-      "releaseDate": "2026-12-10T00:04:57.669Z",
-      "size": 147729344,
-      "digest": "sha256:a180079fbbf4e8da637e12ac0326b9419fbab8dcda0d01e0974e79e9f1828f77",
+      "version": "0.2.91",
+      "releaseDate": "2026-12-12T02:27:19.744Z",
+      "size": 147729358,
+      "digest": "sha256:a13ff21b2cb05ead55ea59faa780c2a89a8b76717df52c30fd9f19eb146e576e",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/continuous/Dungeons-on-Automatic-mac-x64.zip"
     },
     {
@@ -46,10 +46,10 @@
       "label": "Linux x86_64",
       "assetName": "Dungeons-on-Automatic-linux-x86_64.AppImage",
       "feedName": "latest-linux.yml",
-      "version": "0.2.90",
-      "releaseDate": "2026-12-10T00:04:21.064Z",
-      "size": 148063535,
-      "digest": "sha256:767b49d6b67c464f768239eea8c3a8e613a67acf2755bae004bc4c13bef8c25c",
+      "version": "0.2.91",
+      "releaseDate": "2026-12-12T02:27:23.147Z",
+      "size": 148063612,
+      "digest": "sha256:4d58e21180040171ff773306adda1d1f8073b9fc8f0e5d4389e433a29a54d01e",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/continuous/Dungeons-on-Automatic-linux-x86_64.AppImage"
     },
     {
@@ -57,10 +57,10 @@
       "label": "Linux ARM64",
       "assetName": "Dungeons-on-Automatic-linux-arm64.AppImage",
       "feedName": "latest-linux-arm64.yml",
-      "version": "0.2.90",
-      "releaseDate": "2026-12-10T00:04:21.064Z",
-      "size": 148675235,
-      "digest": "sha256:86918b7bf5d60887c54a1d169dce79021ded1ba327912a3552a5509ba128c852",
+      "version": "0.2.91",
+      "releaseDate": "2026-12-12T02:27:23.147Z",
+      "size": 148675268,
+      "digest": "sha256:ad5deab396a3d07ab164a44570601760dd15995feedf31cd5466f47eebd09483",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/continuous/Dungeons-on-Automatic-linux-arm64.AppImage"
     }
   ]
