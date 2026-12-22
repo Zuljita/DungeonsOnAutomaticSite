@@ -5,18 +5,18 @@
   "sourceReleaseTag": "hexes-continuous",
   "releaseName": "Hexes on Automatic — continuous build",
   "publishedAt": "2026-08-19T09:48:59Z",
-  "updatedAt": "2026-12-16T19:28:18Z",
-  "generatedAt": "2026-12-21T18:40:51.057Z",
+  "updatedAt": "2026-12-21T18:56:16Z",
+  "generatedAt": "2026-12-22T01:01:52.640Z",
   "downloads": [
     {
       "id": "windows-x64",
       "label": "Windows installer",
       "assetName": "Hexes-on-Automatic-win-x64-setup.exe",
       "feedName": "latest.yml",
-      "version": "0.1.102",
-      "releaseDate": "2026-12-16T19:26:52.927Z",
-      "size": 94801961,
-      "digest": "sha256:90bd9c986c0f53b1f8bd6d64d19b06eabf66f07184581fe181e13d90d46f89dc",
+      "version": "0.1.104",
+      "releaseDate": "2026-12-21T18:55:16.187Z",
+      "size": 94802046,
+      "digest": "sha256:b97f42f66c60d8f1eae280ece20b90fb14637be222f9e5284886a7d3181f5aaa",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/hexes-continuous/Hexes-on-Automatic-win-x64-setup.exe"
     },
     {
@@ -24,10 +24,10 @@
       "label": "macOS Apple silicon",
       "assetName": "Hexes-on-Automatic-mac-arm64.zip",
       "feedName": "latest-mac.yml",
-      "version": "0.1.102",
-      "releaseDate": "2026-12-16T19:27:26.571Z",
+      "version": "0.1.104",
+      "releaseDate": "2026-12-21T18:55:27.004Z",
       "size": 111719449,
-      "digest": "sha256:01372971fb73b7dec0563f4649d456c3662c0700ad5f835f856711eecf27537d",
+      "digest": "sha256:671193c4d692c944c8ca8e6d228dc3e8387dc394ff602530cd3679c3c36c9a21",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/hexes-continuous/Hexes-on-Automatic-mac-arm64.zip"
     },
     {
@@ -35,10 +35,10 @@
       "label": "macOS Intel",
       "assetName": "Hexes-on-Automatic-mac-x64.zip",
       "feedName": "latest-mac.yml",
-      "version": "0.1.102",
-      "releaseDate": "2026-12-16T19:27:26.571Z",
+      "version": "0.1.104",
+      "releaseDate": "2026-12-21T18:55:27.004Z",
       "size": 117281767,
-      "digest": "sha256:d3657d8153d0456df645c556962968b72ca09931cee36ad1fb8965f6b4c1a043",
+      "digest": "sha256:aae9fc40a57b8f49c3028f94196989e98c28c7aeccb04fd4f41c40617bc2dab5",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/hexes-continuous/Hexes-on-Automatic-mac-x64.zip"
     },
     {
@@ -46,10 +46,10 @@
       "label": "Linux x86_64",
       "assetName": "Hexes-on-Automatic-linux-x86_64.AppImage",
       "feedName": "latest-linux.yml",
-      "version": "0.1.102",
-      "releaseDate": "2026-12-16T19:26:34.642Z",
-      "size": 117431722,
-      "digest": "sha256:82fb4a7e891e3a44f8c01a76cec93f71e2b592110e18a5cc28181ce6e1db070d",
+      "version": "0.1.104",
+      "releaseDate": "2026-12-21T18:54:55.757Z",
+      "size": 117431716,
+      "digest": "sha256:71a1b1cfc613308fcb40cb562e4635705ef29c883f94e88a591b4a558f119b49",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/hexes-continuous/Hexes-on-Automatic-linux-x86_64.AppImage"
     },
     {
@@ -57,10 +57,10 @@
       "label": "Linux ARM64",
       "assetName": "Hexes-on-Automatic-linux-arm64.AppImage",
       "feedName": "latest-linux-arm64.yml",
-      "version": "0.1.102",
-      "releaseDate": "2026-12-16T19:26:34.642Z",
-      "size": 118043340,
-      "digest": "sha256:02bb4c41065617e3a817a6c6a89b98ef47d7403107e6b1c31648e027a63a7d50",
+      "version": "0.1.104",
+      "releaseDate": "2026-12-21T18:54:55.757Z",
+      "size": 118043302,
+      "digest": "sha256:d151979499ec3dcbdca40236ee685929d8cb705659304124c73adf26cdbe27f1",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/hexes-continuous/Hexes-on-Automatic-linux-arm64.AppImage"
     }
   ]
