@@ -5,18 +5,18 @@
   "sourceReleaseTag": "dungeons-continuous",
   "releaseName": "Dungeons on Automatic — continuous build",
   "publishedAt": "2026-08-19T09:49:47Z",
-  "updatedAt": "2026-12-23T06:34:12Z",
-  "generatedAt": "2026-12-23T15:04:21.582Z",
+  "updatedAt": "2026-12-23T16:37:39Z",
+  "generatedAt": "2026-12-23T20:42:11.204Z",
   "downloads": [
     {
       "id": "windows-x64",
       "label": "Windows installer",
       "assetName": "Dungeons-on-Automatic-windows-x64-setup.exe",
       "feedName": "latest.yml",
-      "version": "0.2.102",
-      "releaseDate": "2026-12-23T06:33:11.962Z",
-      "size": 124127715,
-      "digest": "sha256:650e06d3178a00eebd07f50ac87adf6ca3aa3d07a8754a8085ec3c679ab1f938",
+      "version": "0.2.103",
+      "releaseDate": "2026-12-23T16:36:29.206Z",
+      "size": 124127505,
+      "digest": "sha256:eb9be2ae1b06abee580e1a0bf1c7d2b09c968910f55fd32cc563134092e0b046",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/continuous/Dungeons-on-Automatic-windows-x64-setup.exe"
     },
     {
@@ -46,10 +46,10 @@
       "label": "Linux x86_64",
       "assetName": "Dungeons-on-Automatic-linux-x86_64.AppImage",
       "feedName": "latest-linux.yml",
-      "version": "0.2.94",
-      "releaseDate": "2026-12-18T15:45:37.261Z",
-      "size": 148063664,
-      "digest": "sha256:c77ffbdf1089caa1339191b0f7b9c57f0511da3408ed562f30654eb6f5b3ee73",
+      "version": "0.2.103",
+      "releaseDate": "2026-12-23T16:37:24.518Z",
+      "size": 148063530,
+      "digest": "sha256:bcbdf73e607406a86817f7e099976c9ec2b9c61a831eac7687d1b2f7ac345678",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/continuous/Dungeons-on-Automatic-linux-x86_64.AppImage"
     },
     {
@@ -57,10 +57,10 @@
       "label": "Linux ARM64",
       "assetName": "Dungeons-on-Automatic-linux-arm64.AppImage",
       "feedName": "latest-linux-arm64.yml",
-      "version": "0.2.94",
-      "releaseDate": "2026-12-18T15:45:37.261Z",
-      "size": 148675340,
-      "digest": "sha256:c35521c13644cdc948d49e6d15454445b0c700f9e04bbeaa088ae0c2d3e6ee21",
+      "version": "0.2.103",
+      "releaseDate": "2026-12-23T16:37:24.518Z",
+      "size": 148675218,
+      "digest": "sha256:000059e2878c47857b4a619f85d21ef4fe8a07555c4123240a85ca2079706a09",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/continuous/Dungeons-on-Automatic-linux-arm64.AppImage"
     }
   ]
