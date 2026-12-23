@@ -5,18 +5,18 @@
   "sourceReleaseTag": "campaigns-continuous",
   "releaseName": "Campaigns on Automatic — continuous build",
   "publishedAt": "2026-08-21T02:55:49Z",
-  "updatedAt": "2026-12-21T18:57:19Z",
-  "generatedAt": "2026-12-23T15:05:29.897Z",
+  "updatedAt": "2026-12-23T16:39:16Z",
+  "generatedAt": "2026-12-23T20:44:13.527Z",
   "downloads": [
     {
       "id": "windows-x64",
       "label": "Windows installer",
       "assetName": "Campaigns-on-Automatic-win-x64-setup.exe",
       "feedName": "latest.yml",
-      "version": "0.1.81",
-      "releaseDate": "2026-12-21T18:56:15.595Z",
-      "size": 94752063,
-      "digest": "sha256:b24feaedded04cde44a62f809d94b5cdb2a98b537bd5f85f2e9c668e1f525d38",
+      "version": "0.1.82",
+      "releaseDate": "2026-12-23T16:37:28.447Z",
+      "size": 94751992,
+      "digest": "sha256:bb9b402718e69c559b02696d61dd77a4872a547eae1e430a886b0b16416f8a1f",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/campaigns-continuous/Campaigns-on-Automatic-win-x64-setup.exe"
     },
     {
@@ -24,10 +24,10 @@
       "label": "macOS Apple silicon",
       "assetName": "Campaigns-on-Automatic-mac-arm64.zip",
       "feedName": "latest-mac.yml",
-      "version": "0.1.81",
-      "releaseDate": "2026-12-21T18:56:14.224Z",
-      "size": 111659586,
-      "digest": "sha256:77a6f750bf0b8d61932975e57387fe1e91e0fb9f7828b83b46b39edb4b6434b3",
+      "version": "0.1.82",
+      "releaseDate": "2026-12-23T16:37:36.466Z",
+      "size": 111659583,
+      "digest": "sha256:06b112f7996d960b0489775e9be2c0e8c255604ebf66dec08eb5486917a16b8b",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/campaigns-continuous/Campaigns-on-Automatic-mac-arm64.zip"
     },
     {
@@ -35,10 +35,10 @@
       "label": "macOS Intel",
       "assetName": "Campaigns-on-Automatic-mac-x64.zip",
       "feedName": "latest-mac.yml",
-      "version": "0.1.81",
-      "releaseDate": "2026-12-21T18:56:14.224Z",
-      "size": 117221904,
-      "digest": "sha256:a8c8fab34f184a664285a26abe25456ef0ab42a0c5be329490dbcc6d6fe7e3e1",
+      "version": "0.1.82",
+      "releaseDate": "2026-12-23T16:37:36.466Z",
+      "size": 117221901,
+      "digest": "sha256:085ee32647b27f36e450ac6a5b8beb614dfe2bb4dcab90164c6b442e4fe7d9cd",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/campaigns-continuous/Campaigns-on-Automatic-mac-x64.zip"
     },
     {
@@ -46,10 +46,10 @@
       "label": "Linux x86_64",
       "assetName": "Campaigns-on-Automatic-linux-x86_64.AppImage",
       "feedName": "latest-linux.yml",
-      "version": "0.1.81",
-      "releaseDate": "2026-12-21T18:56:00.891Z",
-      "size": 117382661,
-      "digest": "sha256:c22ffed825e7cf78696f53268fea4740bd8c56efe6bff945e40444a59734b6b0",
+      "version": "0.1.82",
+      "releaseDate": "2026-12-23T16:38:24.432Z",
+      "size": 117382660,
+      "digest": "sha256:ec839c556e2a8334e4e0565e36159c52bf7586dc6c765609400a4376709d88fd",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/campaigns-continuous/Campaigns-on-Automatic-linux-x86_64.AppImage"
     },
     {
@@ -57,10 +57,10 @@
       "label": "Linux ARM64",
       "assetName": "Campaigns-on-Automatic-linux-arm64.AppImage",
       "feedName": "latest-linux-arm64.yml",
-      "version": "0.1.81",
-      "releaseDate": "2026-12-21T18:56:00.891Z",
-      "size": 117994275,
-      "digest": "sha256:4b62d91244b9b9659931aae3560e8e7039f84527e9ee69d2d44353d4151ed253",
+      "version": "0.1.82",
+      "releaseDate": "2026-12-23T16:38:24.432Z",
+      "size": 117994272,
+      "digest": "sha256:dde24eef6e0881412031b290722d8b395c7fea3fee06ea6b3225572744d2530e",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/campaigns-continuous/Campaigns-on-Automatic-linux-arm64.AppImage"
     }
   ]
