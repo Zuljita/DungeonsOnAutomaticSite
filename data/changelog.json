@@ -4,6 +4,15 @@
     {
       "kind": "commit",
       "number": null,
+      "title": "Ink map: draw forest (dense_trees) as wall mass, not open ground",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-23T00:05:29-06:00",
+      "shortSha": "6f737ed",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
       "title": "Dungeons: regenerate REGISTRY after rebase",
       "authorName": "Kyle Norton",
       "authoredAt": "2026-12-06T09:30:02-06:00",
