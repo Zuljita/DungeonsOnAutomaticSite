@@ -2,7 +2,7 @@
  *
  * The published art carries no facing mark: the bar is drawn here, on request,
  * so the default token stays clean. Geometry mirrors build-hex-token.py in the
- * monsters repo (style doa-flat-top-hex-v2) so the bar lands exactly on the
+ * monsters repo (style doa-flat-top-hex-v3) so the bar lands exactly on the
  * rendered hex, and the style id is checked before anything is drawn - a future
  * renderer gets no overlay rather than a misaligned one.
  *
@@ -13,7 +13,10 @@
 (function () {
   'use strict';
 
-  var STYLE_ID = 'doa-flat-top-hex-v2';
+  var STYLE_ID = 'doa-flat-top-hex-v3';
+  // v3 art, a regular hexagon, replaced v2 at the same URLs. A page built from an
+  // older package still says v2 but loads v3 art, so both take this geometry.
+  var STYLE_IDS = ['doa-flat-top-hex-v2', STYLE_ID];
   var TOKEN_SIZE = 1254; // every published hex token is square at this size
   var STORAGE_KEY = 'doa:hex-facing-bar';
   var SVG_NS = 'http://www.w3.org/2000/svg';
@@ -24,13 +27,15 @@
   function hexPoints(size) {
     var margin = Math.max(20, Math.round(size * 0.035));
     var right = size - margin - 1;
-    var bottom = size - margin - 1;
-    var quarter = Math.round(size * 0.25);
+    var width = right - margin;
+    var top = Math.round((size - 1) / 2 - width * Math.sqrt(3) / 4);
+    var bottom = size - top - 1;
+    var quarter = Math.round(margin + width / 4);
     var threeQuarters = size - quarter - 1;
     var middle = Math.floor(size / 2);
     return [
-      [quarter, margin],
-      [threeQuarters, margin],
+      [quarter, top],
+      [threeQuarters, top],
       [right, middle],
       [threeQuarters, bottom],
       [quarter, bottom],
@@ -150,7 +155,7 @@
     var frames = [];
     var tokens = document.querySelectorAll('.token-frame .token--hex');
     for (var i = 0; i < tokens.length; i += 1) {
-      if (tokens[i].getAttribute('data-hex-style') !== STYLE_ID) continue;
+      if (STYLE_IDS.indexOf(tokens[i].getAttribute('data-hex-style')) === -1) continue;
       var frame = tokens[i].parentNode;
       frame.appendChild(buildOverlay(TOKEN_SIZE));
       frames.push({ frame: frame, img: tokens[i] });
@@ -242,7 +247,7 @@
       hexPoints: hexPoints,
       backBar: backBar,
       TOKEN_SIZE: TOKEN_SIZE,
-      STYLE_ID: STYLE_ID
+      STYLE_IDS: STYLE_IDS
     });
     return;
   }

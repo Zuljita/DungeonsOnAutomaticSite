@@ -27,14 +27,14 @@ vm.runInContext(source, context, { filename: 'hex-facing.js' });
 assert.ok(api, 'hex-facing.js did not expose its geometry to the test hook');
 
 // build-hex-token.py, hex_points(size=1254, margin=44):
-//   quarter = 314, three_quarters = 939, middle = 627, left/top = 44,
-//   right/bottom = 1209.
+//   quarter = 335, three_quarters = 918, middle = 627, left = 44, right = 1209,
+//   top = 122, bottom = 1131.
 const EXPECTED_POINTS = [
-  [314, 44],
-  [939, 44],
+  [335, 122],
+  [918, 122],
   [1209, 627],
-  [939, 1209],
-  [314, 1209],
+  [918, 1131],
+  [335, 1131],
   [44, 627]
 ];
 
@@ -43,7 +43,12 @@ const EXPECTED_POINTS = [
 const hexPoints = (size) => Array.from(api.hexPoints(size), ([x, y]) => [x, y]);
 
 assert.equal(api.TOKEN_SIZE, 1254, 'published hex tokens are 1254px square');
-assert.equal(api.STYLE_ID, 'doa-flat-top-hex-v2', 'guarded style id changed');
+// Pages built from a package that still says v2 load v3 art from the same URLs.
+assert.deepEqual(
+  Array.from(api.STYLE_IDS),
+  ['doa-flat-top-hex-v2', 'doa-flat-top-hex-v3'],
+  'guarded style ids changed'
+);
 assert.deepEqual(
   hexPoints(api.TOKEN_SIZE),
   EXPECTED_POINTS,
@@ -78,6 +83,13 @@ for (const size of [512, 1254, 2048]) {
   assert.equal(points[2][1], points[5][1], `east and west vertices must be level at ${size}`);
   assert.equal(points[0][1], points[1][1], `top edge must be flat at ${size}`);
   assert.equal(points[4][1], points[3][1], `bottom edge must be flat at ${size}`);
+  const sides = points.map(([x, y], i) =>
+    Math.hypot(points[(i + 1) % 6][0] - x, points[(i + 1) % 6][1] - y)
+  );
+  assert.ok(
+    Math.max(...sides) - Math.min(...sides) < 2,
+    `hexagon must be regular at ${size}, sides ${sides}`
+  );
 }
 
 console.log('hex facing geometry ok');
