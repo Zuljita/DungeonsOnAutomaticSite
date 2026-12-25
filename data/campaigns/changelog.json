@@ -4,6 +4,15 @@
     {
       "kind": "commit",
       "number": null,
+      "title": "Move the app-neutral NPC services into packages/npc",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-25T00:22:10-06:00",
+      "shortSha": "f91a7f9",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
       "title": "Add experimental RPG Stories GM and player exports",
       "authorName": "Kyle Norton",
       "authoredAt": "2026-12-06T08:48:16-06:00",
