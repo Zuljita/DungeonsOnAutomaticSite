@@ -4,6 +4,24 @@
     {
       "kind": "commit",
       "number": null,
+      "title": "PROJECT.md: the player map shows visible furniture as its shape",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-23T00:36:59-06:00",
+      "shortSha": "87e821c",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Ink map: draw furniture as real-size objects, and show it to players",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-23T00:36:31-06:00",
+      "shortSha": "50ae013",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
       "title": "Ink map: draw forest (dense_trees) as wall mass, not open ground",
       "authorName": "Kyle Norton",
       "authoredAt": "2026-12-23T00:05:29-06:00",
