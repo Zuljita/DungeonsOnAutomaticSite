@@ -4,6 +4,51 @@
     {
       "kind": "commit",
       "number": null,
+      "title": "Strip GM lines from notes marked player-visible",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-27T09:01:13-06:00",
+      "shortSha": "888e5c8",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Let each map plate say whose it is",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:51:55-06:00",
+      "shortSha": "0eb492c",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Name the licence inside a monster's saved sheet",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:41:18-06:00",
+      "shortSha": "74d8a71",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Stop Campaigns counting a link to a picture as a missing note",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:11:44-06:00",
+      "shortSha": "642d429",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Let a vault export carry a PNG into assets/",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:02:13-06:00",
+      "shortSha": "9a40466",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
       "title": "Give Hexes lair leaders character sheets",
       "authorName": "Kyle Norton",
       "authoredAt": "2026-12-26T00:00:10-06:00",
