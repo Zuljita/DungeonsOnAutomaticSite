@@ -4,6 +4,15 @@
     {
       "kind": "commit",
       "number": null,
+      "title": "Keep the secret section out of notes marked player-visible",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-28T23:50:44-06:00",
+      "shortSha": "3b02326",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
       "title": "Strip GM lines from notes marked player-visible",
       "authorName": "Kyle Norton",
       "authoredAt": "2026-12-27T09:01:13-06:00",
