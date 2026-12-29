@@ -5,18 +5,18 @@
   "sourceReleaseTag": "campaigns-continuous",
   "releaseName": "Campaigns on Automatic — continuous build",
   "publishedAt": "2026-08-21T02:55:49Z",
-  "updatedAt": "2026-12-29T05:55:57Z",
-  "generatedAt": "2026-12-29T06:13:06.390Z",
+  "updatedAt": "2026-12-29T06:15:09Z",
+  "generatedAt": "2026-12-29T15:05:43.600Z",
   "downloads": [
     {
       "id": "windows-x64",
       "label": "Windows installer",
       "assetName": "Campaigns-on-Automatic-win-x64-setup.exe",
       "feedName": "latest.yml",
-      "version": "0.1.89",
-      "releaseDate": "2026-12-29T05:55:06.974Z",
-      "size": 94756738,
-      "digest": "sha256:b8003b48f47879a95a2886fcd9cd01980a5709b9c6e941d281cfdef2792e525c",
+      "version": "0.1.90",
+      "releaseDate": "2026-12-29T06:14:25.935Z",
+      "size": 94756621,
+      "digest": "sha256:cff2c154bbc2a23137a027b4dad55b5e02c636f27279753c495a98dcac9c3885",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/campaigns-continuous/Campaigns-on-Automatic-win-x64-setup.exe"
     },
     {
