@@ -4,6 +4,267 @@
     {
       "kind": "commit",
       "number": null,
+      "title": "Strip GM lines from notes marked player-visible",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-27T09:01:13-06:00",
+      "shortSha": "888e5c8",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Give the counter and Find an Item one answer",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-27T08:25:49-06:00",
+      "shortSha": "f302ecb",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Leave everyday goods on the counter in a strict town",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-27T08:22:33-06:00",
+      "shortSha": "f553d4e",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Put the note on reading a picture above the call it describes",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:56:52-06:00",
+      "shortSha": "6753c87",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Keep the GM's truths out of a revealed town note",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:56:16-06:00",
+      "shortSha": "b16209d",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Quote one price for one thing on a counter",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:54:56-06:00",
+      "shortSha": "845fcbc",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Fill a commission without taking over another town's notes",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:53:43-06:00",
+      "shortSha": "b529bb2",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Say what one price buys on the counter",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:52:34-06:00",
+      "shortSha": "285af2b",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Let each map plate say whose it is",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:51:55-06:00",
+      "shortSha": "0eb492c",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Keep a gate's name off the gate it names",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:49:31-06:00",
+      "shortSha": "2d367b4",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Record that no model was tried for the ruler or the trades",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:44:49-06:00",
+      "shortSha": "3c3e29c",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Open a town whose ruler has a rank this version lacks",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:44:27-06:00",
+      "shortSha": "b39b259",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Keep a small town's dead weaker than a city's",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:44:03-06:00",
+      "shortSha": "9487058",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Say when no craftsman here could take the work",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:43:18-06:00",
+      "shortSha": "fec672e",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Quote the monster library's own notice in full",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:41:30-06:00",
+      "shortSha": "2546dee",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Name the licence inside a monster's saved sheet",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:41:18-06:00",
+      "shortSha": "74d8a71",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Run the combined renderer steps against the town each one needs",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:26:52-06:00",
+      "shortSha": "738803a",
+      "commits": []
+    },
+    {
+      "kind": "pull-request",
+      "number": 119,
+      "title": "Merge the map plates",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:25:58-06:00",
+      "shortSha": "082d165",
+      "commits": []
+    },
+    {
+      "kind": "pull-request",
+      "number": 138,
+      "title": "Merge the stocked shelf",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:25:52-06:00",
+      "shortSha": "0eed6f4",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Export town maps, by hand and with every vault export",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:11:44-06:00",
+      "shortSha": "a0ff91c",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Give every trade in town its own ratio",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:05:58-06:00",
+      "shortSha": "eb2141d",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Put Towns on the family's vault disk IO",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:04:57-06:00",
+      "shortSha": "8e45974",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Let a vault export carry a PNG into assets/",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:02:13-06:00",
+      "shortSha": "9a40466",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Stock every selling door from the shared price list",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:01:58-06:00",
+      "shortSha": "6743056",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Open What Can I Buy Here on the counter",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:01:58-06:00",
+      "shortSha": "6f6668c",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Credit the GCS Master Library in the Towns notices",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T08:01:50-06:00",
+      "shortSha": "3b895eb",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Tidy the town map's ink so it survives being printed",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T07:59:31-06:00",
+      "shortSha": "7439428",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Draw the town map as printable plates, one per band",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T07:59:31-06:00",
+      "shortSha": "5b4cb74",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Give monstrous and undead rulers a real stat block",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-26T07:53:15-06:00",
+      "shortSha": "044e8c9",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
       "title": "Give Hexes lair leaders character sheets",
       "authorName": "Kyle Norton",
       "authoredAt": "2026-12-26T00:00:10-06:00",
