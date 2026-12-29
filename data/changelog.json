@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "kind": "pull-request",
+      "number": 203,
+      "title": "Hexes: dungeon orders, monsters from owned books, and mixed-species lairs",
+      "authorName": "Zuljita",
+      "authoredAt": "2026-12-29T09:28:59-06:00",
+      "shortSha": "b539c7c",
+      "commits": [
+        "Finish the Hexes lair, book and dungeon-order issues"
+      ]
+    },
+    {
       "kind": "commit",
       "number": null,
       "title": "Give a set piece's name to its anchor room only",
