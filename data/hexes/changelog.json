@@ -2,6 +2,32 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "kind": "pull-request",
+      "number": 200,
+      "title": "Towns: stocked shelves, monstrous rulers, trade ratios and map plates",
+      "authorName": "Zuljita",
+      "authoredAt": "2026-12-28T23:47:51-06:00",
+      "shortSha": "42fd856",
+      "commits": [
+        "Let a vault export carry a PNG into assets/",
+        "Name the licence inside a monster's saved sheet",
+        "Let each map plate say whose it is",
+        "Strip GM lines from notes marked player-visible"
+      ]
+    },
+    {
+      "kind": "pull-request",
+      "number": 199,
+      "title": "Make the Dungeons planner's controls and notices tell the truth",
+      "authorName": "Zuljita",
+      "authoredAt": "2026-12-28T23:46:35-06:00",
+      "shortSha": "a7d01b6",
+      "commits": [
+        "Hexes: count who can live on a hex, and check every crosswalk id",
+        "Correct why 34 book monsters were read from the name alone"
+      ]
+    },
+    {
       "kind": "commit",
       "number": null,
       "title": "Give Hexes lair leaders character sheets",
