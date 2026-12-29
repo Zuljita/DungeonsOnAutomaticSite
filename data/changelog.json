@@ -4,6 +4,15 @@
     {
       "kind": "commit",
       "number": null,
+      "title": "Give a set piece's name to its anchor room only",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-29T00:30:48-06:00",
+      "shortSha": "cac8bf0",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
       "title": "Give Hexes lair leaders character sheets",
       "authorName": "Kyle Norton",
       "authoredAt": "2026-12-26T00:00:10-06:00",
