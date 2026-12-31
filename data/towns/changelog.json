@@ -4,6 +4,60 @@
     {
       "kind": "commit",
       "number": null,
+      "title": "The vault spec learns the march band and lair occupancy (0.3.0)",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-30T07:16:34-06:00",
+      "shortSha": "2e96d8c",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Hexes exports pass the vault spec's own validator, and tests now check it",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-30T07:16:34-06:00",
+      "shortSha": "ca59adb",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Bring the Campaign Vault spec into the monorepo, history included",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-30T07:07:00-06:00",
+      "shortSha": "d1969d2",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Dungeons draws its extra set pieces, and Towns gets its middens",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-30T07:06:48-06:00",
+      "shortSha": "547b939",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Campaigns gets a GM control sheet built from the party's GCS files",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-30T07:06:48-06:00",
+      "shortSha": "41d4ee1",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
+      "title": "Hexes writes the march band and lair patrols, and the atlas shows them",
+      "authorName": "Kyle Norton",
+      "authoredAt": "2026-12-30T07:06:48-06:00",
+      "shortSha": "c8f4f13",
+      "commits": []
+    },
+    {
+      "kind": "commit",
+      "number": null,
       "title": "Finish the Hexes lair, book and dungeon-order issues",
       "authorName": "Kyle Norton",
       "authoredAt": "2026-12-29T00:22:01-06:00",
