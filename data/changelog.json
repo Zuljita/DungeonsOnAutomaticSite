@@ -3,6 +3,22 @@
   "entries": [
     {
       "kind": "pull-request",
+      "number": 205,
+      "title": "GM control sheet, lair patrols on the atlas, more varied dungeon set pieces, and valid Hexes vaults",
+      "authorName": "Zuljita",
+      "authoredAt": "2026-12-30T17:23:09-06:00",
+      "shortSha": "8c5e509",
+      "commits": [
+        "Dungeons draws its extra set pieces, and Towns gets its middens",
+        "Campaigns gets a GM control sheet built from the party's GCS files",
+        "Hexes writes the march band and lair patrols, and the atlas shows them",
+        "Bring the Campaign Vault spec into the monorepo, history included",
+        "The vault spec learns the march band and lair occupancy (0.3.0)",
+        "Hexes exports pass the vault spec's own validator, and tests now check it"
+      ]
+    },
+    {
+      "kind": "pull-request",
       "number": 203,
       "title": "Hexes: dungeon orders, monsters from owned books, and mixed-species lairs",
       "authorName": "Zuljita",
