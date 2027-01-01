@@ -5,18 +5,18 @@
   "sourceReleaseTag": "towns-continuous",
   "releaseName": "Towns on Automatic — continuous build",
   "publishedAt": "2026-08-22T00:41:58Z",
-  "updatedAt": "2026-12-30T23:25:46Z",
-  "generatedAt": "2027-01-01T15:39:42.332Z",
+  "updatedAt": "2027-01-01T17:28:01Z",
+  "generatedAt": "2027-01-01T21:53:18.277Z",
   "downloads": [
     {
       "id": "windows-x64",
       "label": "Windows installer",
       "assetName": "Towns-on-Automatic-win-x64-setup.exe",
       "feedName": "latest.yml",
-      "version": "0.1.97",
-      "releaseDate": "2026-12-30T23:25:00.243Z",
-      "size": 95014974,
-      "digest": "sha256:2d896f771ee7126fcf767531738a74fb07bf8df213271b2562f799b0e0bf0cd1",
+      "version": "0.1.98",
+      "releaseDate": "2027-01-01T17:26:57.258Z",
+      "size": 95014780,
+      "digest": "sha256:10ae0cd512f1648c70ada8627bb0a9bac54b591d7093c656582f4d6c4d478e04",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/towns-continuous/Towns-on-Automatic-win-x64-setup.exe"
     },
     {
@@ -24,10 +24,10 @@
       "label": "macOS Apple silicon",
       "assetName": "Towns-on-Automatic-mac-arm64.zip",
       "feedName": "latest-mac.yml",
-      "version": "0.1.96",
-      "releaseDate": "2026-12-30T17:01:45.443Z",
-      "size": 112113078,
-      "digest": "sha256:94923cc8d7a7be25602492a5fb9df45ad0e7934187fd228ce3a41182e16dd9fe",
+      "version": "0.1.98",
+      "releaseDate": "2027-01-01T17:27:03.619Z",
+      "size": 112113171,
+      "digest": "sha256:88d5651cf8a401dd0ae18eddedf560752c18b8eb631ba29a95a5b686705192b2",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/towns-continuous/Towns-on-Automatic-mac-arm64.zip"
     },
     {
@@ -35,10 +35,10 @@
       "label": "macOS Intel",
       "assetName": "Towns-on-Automatic-mac-x64.zip",
       "feedName": "latest-mac.yml",
-      "version": "0.1.96",
-      "releaseDate": "2026-12-30T17:01:45.443Z",
-      "size": 117675396,
-      "digest": "sha256:c1adbbbef82b5126b2087135684fd4c405a9d3653e8899a2941a2acafd84b4ac",
+      "version": "0.1.98",
+      "releaseDate": "2027-01-01T17:27:03.619Z",
+      "size": 117675489,
+      "digest": "sha256:c6f0f9aac4e331dbea165fb14f58d0419c8c7f1039a5619cbc8c0a28c53c753f",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/towns-continuous/Towns-on-Automatic-mac-x64.zip"
     },
     {
@@ -46,10 +46,10 @@
       "label": "Linux x86_64",
       "assetName": "Towns-on-Automatic-linux-x86_64.AppImage",
       "feedName": "latest-linux.yml",
-      "version": "0.1.96",
-      "releaseDate": "2026-12-30T17:02:53.671Z",
-      "size": 117887186,
-      "digest": "sha256:9bbbd7921705f8ae0f3491c86e37b1288b133f33a2067e30f517361d407460e1",
+      "version": "0.1.98",
+      "releaseDate": "2027-01-01T17:26:41.702Z",
+      "size": 117891189,
+      "digest": "sha256:77d7279332c99b7f5a9b7effa097c86ecea141692004099129f07e560252ceae",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/towns-continuous/Towns-on-Automatic-linux-x86_64.AppImage"
     },
     {
@@ -57,10 +57,10 @@
       "label": "Linux ARM64",
       "assetName": "Towns-on-Automatic-linux-arm64.AppImage",
       "feedName": "latest-linux-arm64.yml",
-      "version": "0.1.96",
-      "releaseDate": "2026-12-30T17:02:53.671Z",
-      "size": 118498944,
-      "digest": "sha256:d74c93fcb3456075dcd2532f0f1f083878d7109532f34a418917332a86503786",
+      "version": "0.1.98",
+      "releaseDate": "2027-01-01T17:26:41.702Z",
+      "size": 118498875,
+      "digest": "sha256:05158950400ec09ea5cfb52845a4570dd032f73f2381a7447feacf50a2cf369e",
       "url": "https://github.com/Zuljita/DungeonsOnAutomaticSite/releases/download/towns-continuous/Towns-on-Automatic-linux-arm64.AppImage"
     }
   ]
